@@ -1,6 +1,7 @@
 ResQMesh – Zero-Internet Disaster Mesh Relay
 
 Team: HYGIEIA (4 members)
+
 Tagline: When towers fall, every phone becomes a tower's helper.
 
 About the Project:
